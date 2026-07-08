@@ -54,6 +54,7 @@ The dataset contains information about railway ticket bookings, including:
 - NumPy
 - Matplotlib
 - Seaborn
+- Plotly
 
 ---
 
